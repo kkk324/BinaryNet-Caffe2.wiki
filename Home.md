@@ -23,9 +23,8 @@ bn2 = brew.spatial_bn(model, fc2, 'bn2',dim_in = 20)
 see https://zhuanlan.zhihu.com/p/27096092
 
 2.Key parts: build binarization functions
-
-    Understand and test binarization functions of Theano version (I'm here now)
-    Porting
+  1. Understand and test binarization functions of Theano version (I'm here now)
+  2. Porting.
 
 Refs. 
 1. QNN Theano version paper https://arxiv.org/abs/1609.07061
